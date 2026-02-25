@@ -1,0 +1,119 @@
+
+.postit { /*tamaño predeterminado del post it */
+  
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: hsl(0, 0%, 13%);
+  aspect-ratio: 1 / 1;
+  width: 20.1rem ;
+  height: 24.6rem;
+  border: 2px solid black;
+  border-radius: 10px 10px 10px 10px;
+  overflow: hidden;
+  resize:both;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  
+  
+
+}
+
+
+.nuevanot{
+  border-bottom: 3px solid black;
+  border-radius: 5px 5px 0 0;
+  width: 100%;
+  background-color: rgb(139, 240, 139);
+  padding: 0px 0px 0px 0px;
+  display: flex;
+  justify-content: space-between;
+
+}
+
+button {
+  background: rgb(139, 240, 139); /*boton en si. los mantiene con el tono indicado y sin bordes*/
+  border: none;
+}
+
+.agregar:hover{ /*agrega otro post it mas */
+  display: flex;
+  flex-direction: row-reverse;
+  background-color: rgb(139, 248, 184); /* cambia el color del botton */
+  border-radius: 100%;
+}
+
+.btncerrar{ /*botones centrados en la derecha */
+  display: flex;
+  justify-content: flex-start;
+}
+
+.btnderecha{
+  display: flex;
+  justify-content: flex-start;
+}
+
+.cambfondo:hover{/*boton para cambiar en un futuro el fondo*/
+  background-color: rgb(139, 248, 184); 
+ border-radius: 100%;
+
+}
+
+.cerrar:hover{
+background-color: rgb(139, 248, 184);
+}
+
+/* Estilo para el Título Editable */
+.nota-input-titulo {
+  outline: none;
+  background-color: rgb(127, 252, 127);
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #222;
+  border: none;
+width: 1920px;
+}
+
+.contenedor{
+  position: relative;
+  background-image:url(hojas\ de\ arbol.jpg);
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+
+
+.overley {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0px 0px 5px 5px;
+}
+
+/* Estilo para el Contenido */
+.nota-input-contenido {
+   width: 80%;
+    height: 70%;
+    background: rgba(164, 241, 171, 0.637); /* Color estilo post-it */
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 18px;
+    resize: none;
+    outline: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+
+
+
+/* Un toque sutil cuando estás escribiendo */
+.nota-input-titulo:focus::placeholder {
+  color: #ccc;
+}

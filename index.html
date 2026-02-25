@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <main class="postit"> 
+        <div class="notaconetenedor">
+
+            <!-- Cabecera principal -->
+            <div class="nuevanot"> 
+                <button class="btnagregarnota">
+                    <img class="agregar" src="circle-plus.svg" alt="Agregar Nota">
+                </button> 
+
+                <div class="btnderecha">
+                    <button class="btncambfondo">
+                        <img class="cambfondo" src="circle-ellipsis.png" alt="Cambiar Fondo">
+                    </button>
+
+                    <!-- Botón cerrar principal agregado para JS -->
+                    <button class="btncerrar">
+                        <img class="cerrar" src="x.png" alt="Cerrar">
+                    </button>
+                </div>
+            </div>
+
+            <!-- Título editable -->
+            <input type="text" class="nota-input-titulo" placeholder="Título de la nota..." >
+
+        </div>
+
+        <!-- Contenedor de notas -->
+        <div class="contenedor">
+            <div class="overley">
+                <textarea class="nota-input-contenido" placeholder="Empieza a escribir..."></textarea> 
+            </div>
+        </div>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
